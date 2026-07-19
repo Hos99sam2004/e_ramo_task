@@ -34,7 +34,6 @@ class Articalscard extends StatelessWidget {
                       image: AssetImage("assets/Articals.png"),
                     ),
                   ),
-                  // child: Image.asset("assets/Articals.png"),
                 ),
                 const SizedBox(height: 6),
                 const Text(

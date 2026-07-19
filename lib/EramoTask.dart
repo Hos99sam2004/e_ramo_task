@@ -28,13 +28,7 @@ class _EramoTaskState extends State<EramoTask> {
         children: [
           Container(
             width: double.infinity,
-            decoration: const BoxDecoration(
-              // color: Color(0xFF00ACC1),
-              // borderRadius: BorderRadius.only(
-              //   bottomLeft: Radius.circular(30),
-              //   bottomRight: Radius.circular(30),
-              // ),
-            ),
+            decoration: const BoxDecoration(),
             padding: const EdgeInsets.all(20),
             child: Column(
               children: [
@@ -130,6 +124,7 @@ class _EramoTaskState extends State<EramoTask> {
           Expanded(
             child: Container(
               width: double.infinity,
+              padding: EdgeInsets.only(top: 23),
               decoration: BoxDecoration(
                 color: Colors.white,
                 borderRadius: BorderRadius.only(

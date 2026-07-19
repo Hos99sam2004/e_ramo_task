@@ -86,7 +86,7 @@ class ListViewCard extends StatelessWidget {
               hasdiscount
                   ? Positioned(
                       top: 8,
-                      left: 0,
+                      left: 2,
                       child: Container(
                         padding: const EdgeInsets.symmetric(
                           horizontal: 6,
@@ -106,8 +106,8 @@ class ListViewCard extends StatelessWidget {
                   : SizedBox(),
               hasPrice
                   ? Positioned(
-                      bottom: 8,
-                      right: 8,
+                      bottom: 0,
+                      right: 0,
                       child: Container(
                         padding: const EdgeInsets.symmetric(
                           horizontal: 6,
