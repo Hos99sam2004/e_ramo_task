@@ -1,9 +1,7 @@
 import 'package:flutter/material.dart';
 
 class Banner2 extends StatelessWidget {
-  const Banner2({
-    super.key,
-  });
+  const Banner2({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -14,15 +12,18 @@ class Banner2 extends StatelessWidget {
         color: Colors.white,
         borderRadius: BorderRadius.circular(15),
         border: Border.all(color: Colors.grey.shade200, width: 5),
+        boxShadow: const [
+          BoxShadow(
+            color: Colors.black12,
+            blurRadius: 15,
+            offset: Offset(0, 5),
+          ),
+        ],
       ),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          Image.asset(
-            "assets/Banner2.png",
-            width: 192,
-            height: 195,
-          ),
+          Image.asset("assets/Banner2.png", width: 192, height: 195),
           Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -35,10 +36,7 @@ class Banner2 extends StatelessWidget {
               ),
               const Text(
                 'For 24 Hour only',
-                style: TextStyle(
-                  fontWeight: FontWeight.bold,
-                  fontSize: 14,
-                ),
+                style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14),
               ),
               const Text(
                 'Fantastic Courses waiting you,\nso don\'t miss the opportunity',
@@ -55,10 +53,7 @@ class Banner2 extends StatelessWidget {
                 ),
                 child: const Text(
                   'Join Now',
-                  style: TextStyle(
-                    fontSize: 10,
-                    color: Colors.white,
-                  ),
+                  style: TextStyle(fontSize: 10, color: Colors.white),
                 ),
               ),
             ],
